@@ -1,5 +1,7 @@
 # ghlearning-easyxunit
 
+[![.NET](https://github.com/gordon-hung/ghlearning-easyxunit/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-easyxunit/actions/workflows/dotnet.yml) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-easyxunit/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-easyxunit)
+
 [English](README.md) | **繁體中文**
 
 以 [xUnit.net](https://github.com/xunit/xunit) 撰寫單元測試的精簡範例：一個小型的 `CalculatorUtensil` 類別，以及使用資料驅動 `[Theory]` 與 `[InlineData]` 測試它的測試專案。

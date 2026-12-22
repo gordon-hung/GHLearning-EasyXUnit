@@ -1,5 +1,7 @@
 # ghlearning-easyxunit
 
+[![.NET](https://github.com/gordon-hung/ghlearning-easyxunit/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-easyxunit/actions/workflows/dotnet.yml) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-easyxunit/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-easyxunit)
+
 **English** | [繁體中文](README.zh-TW.md)
 
 A minimal example of unit testing with [xUnit.net](https://github.com/xunit/xunit): a small `CalculatorUtensil` class with static methods and a test project that covers it with data-driven `[Theory]` tests and `[InlineData]` cases.
