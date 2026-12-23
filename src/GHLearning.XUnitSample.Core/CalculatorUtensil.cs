@@ -1,4 +1,4 @@
-﻿namespace GHLearning.EasyXUnit.Core;
+﻿namespace GHLearning.XUnitSample.Core;
 
 public class CalculatorUtensil
 {

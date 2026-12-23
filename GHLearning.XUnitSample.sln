@@ -5,11 +5,11 @@ VisualStudioVersion = 17.13.35818.85 d17.13
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.EasyXUnit.Core", "src\GHLearning.EasyXUnit.Core\GHLearning.EasyXUnit.Core.csproj", "{9353C3B0-88BB-4905-9283-6CC5C3381A88}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.XUnitSample.Core", "src\GHLearning.XUnitSample.Core\GHLearning.XUnitSample.Core.csproj", "{9353C3B0-88BB-4905-9283-6CC5C3381A88}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{75613B96-E920-421F-8757-645728480BEC}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.EasyXUnit.CoreTests", "test\GHLearning.EasyXUnit.CoreTests\GHLearning.EasyXUnit.CoreTests.csproj", "{6665ADF6-2687-48DA-B0B0-D1A0A83E18A1}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.XUnitSample.CoreTests", "test\GHLearning.XUnitSample.CoreTests\GHLearning.XUnitSample.CoreTests.csproj", "{6665ADF6-2687-48DA-B0B0-D1A0A83E18A1}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

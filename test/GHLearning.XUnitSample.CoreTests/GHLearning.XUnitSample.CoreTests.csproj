@@ -15,7 +15,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\GHLearning.EasyXUnit.Core\GHLearning.EasyXUnit.Core.csproj" />
+    <ProjectReference Include="..\..\src\GHLearning.XUnitSample.Core\GHLearning.XUnitSample.Core.csproj" />
   </ItemGroup>
 
 </Project>

@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-easyxunit**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-xunit-sample**.
 
 ## Read the README first
 
@@ -15,13 +15,13 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-easyxunit`
-- Solution: `GHLearning.EasyXUnit.sln`
+- GitHub: `gordon-hung/ghlearning-xunit-sample`
+- Solution: `GHLearning.XUnitSample.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
 - Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.EasyXUnit.Core/GHLearning.EasyXUnit.Core.csproj` (library/app)
-  - `test/GHLearning.EasyXUnit.CoreTests/GHLearning.EasyXUnit.CoreTests.csproj` (tests)
+  - `src/GHLearning.XUnitSample.Core/GHLearning.XUnitSample.Core.csproj` (library/app)
+  - `test/GHLearning.XUnitSample.CoreTests/GHLearning.XUnitSample.CoreTests.csproj` (tests)
 
 ## Build and test
 
